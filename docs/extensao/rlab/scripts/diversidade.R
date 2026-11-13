@@ -5,7 +5,7 @@
 # ======================================================================
 
 
-# ---- Roteiro da aula prática (30/10 · EE7) ----
+# ---- Roteiro da aula prática (EE7) ----
 
 # ---- 1. Dados ----
 cx <- read.csv("dados/caixeta.csv")   # no seu projeto: read.csv("dados/caixeta.csv")
@@ -90,6 +90,25 @@ rbind(
   `parcelas dentro de retiro` = particao(ab_parc[grepl("retiro", rownames(ab_parc)), ]),
   `entre os caixetais`        = particao(ab_local)
 ) |> round(2)
+
+
+# ---- Partição aditiva em dois níveis ----
+alfa_parc  <- mean(rowSums(ab_parc > 0))    # média das 15 parcelas
+alfa_local <- mean(rowSums(ab_local > 0))   # média dos 3 caixetais
+gama       <- sum(colSums(ab_local) > 0)    # riqueza total
+
+part <- c(`alfa (parcela)`                     = alfa_parc,
+          `beta 1 (entre parcelas do caixetal)` = alfa_local - alfa_parc,
+          `beta 2 (entre caixetais)`            = gama - alfa_local)
+knitr::kable(cbind(especies = part, porcentagem = 100 * part / gama), digits = 1,
+             caption = "Partição aditiva da riqueza dos caixetais.")
+
+pct <- 100 * part / gama
+par(mar = c(4, 1, 1, 1))
+b <- barplot(as.matrix(pct), horiz = TRUE, col = c("#78c2ad", "#2c7a5e", "#d95f02"),
+             xlab = "Porcentagem da riqueza total", border = "white")
+text(cumsum(pct) - pct / 2, b, paste0(c("alfa", "beta 1", "beta 2"), "\n", round(pct), "%"),
+     col = c("black", "white", "white"), font = 2)
 
 
 # ---- 6. Exercícios ----

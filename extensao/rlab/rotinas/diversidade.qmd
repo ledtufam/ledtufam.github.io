@@ -9,10 +9,10 @@ order: 6
 **Nível:** intermediário · **Pacotes:** apenas R básico · **Disciplina:** [FGD320 - Fitossociologia](/ensino/graduacao/fitossociologia.qmd) · [Baixar script](../scripts/diversidade.R){download="diversidade.R"} · [Baixar dados caixeta](../dados/caixeta.csv){download="caixeta.csv"}
 :::
 
-Na prática de [heterogeneidade](heterogeneidade.qmd), o caixetal da Jureia teve mais espécies (22) que os outros dois (13). Mas ele também foi amostrado com o mesmo esforço? Com **menos árvores**, esperamos encontrar **menos espécies**, mesmo que a comunidade seja igualmente rica. Nesta rotina, vemos como comparar a riqueza de forma justa, estimar quantas espécies faltam e separar a diversidade **dentro** e **entre** as áreas.
+Na prática de [heterogeneidade](heterogeneidade.qmd), o caixetal da Jureia teve mais espécies (22) que os outros dois (13 cada). Os três foram amostrados com a **mesma área** (5 parcelas de 200 m²), mas não com o **mesmo número de árvores**: a riqueza cresce com o número de indivíduos amostrados, então comparar o número bruto de espécies pode enganar. Nesta rotina, vemos como verificar se a amostragem foi suficiente, comparar a riqueza de forma justa, estimar quantas espécies faltam e separar a diversidade **dentro** e **entre** os caixetais.
 
 ::: {.callout-tip appearance="simple"}
-## Roteiro da aula prática (30/10 · EE7)
+## Roteiro da aula prática (EE7)
 
 1.  Construir a curva do coletor (seção 2);
 2.  Comparar os caixetais pela rarefação (seção 3);
@@ -36,7 +36,7 @@ rowSums(ab_local)                                    # árvores por caixetal
 
 ## 2. Curva do coletor (acumulação de espécies)
 
-A **curva do coletor** mostra quantas espécies novas aparecem à medida que acrescentamos parcelas. Se ela se **estabiliza** (assíntota), a amostragem foi suficiente. Como a ordem das parcelas muda o resultado, sorteamos a ordem muitas vezes e usamos a média:
+A **curva do coletor** mostra quantas espécies novas aparecem à medida que acrescentamos parcelas. Se ela se **estabiliza** (assíntota), a amostragem foi suficiente. Como a ordem das parcelas muda o resultado, sorteamos a ordem muitas vezes e usamos a média, com um intervalo de 95% (Schilling et al. 2012):
 
 ```{r}
 coletor <- function(m, n_perm = 200) {
@@ -64,6 +64,10 @@ lines(cc$parcelas, cc$media, lwd = 2, col = "#2c7a5e")
 points(cc$parcelas, cc$media, pch = 19, col = "#2c7a5e")
 ```
 
+::: {.callout-warning appearance="simple"}
+**Cuidado ao ler a curva.** Em florestas tropicais, a curva raramente estabiliza de verdade, e a mudança de escala dos eixos pode dar a impressão de estabilização (Martins 2012; Schilling et al. 2012). Aqui, as 15 parcelas vêm de **três caixetais diferentes**: cada caixetal novo traz espécies que não existem nos outros, e a curva continua subindo. Faça também a curva de cada caixetal: `coletor(ab_parc[grepl("jureia", rownames(ab_parc)), ])`.
+:::
+
 ## 3. Rarefação: comparar a riqueza com o mesmo número de indivíduos
 
 A **rarefação** (Hurlbert 1971) responde: *quantas espécies esperaríamos encontrar se tivéssemos amostrado só $n$ indivíduos?* Assim, comparamos as áreas com o **mesmo esforço**:
@@ -82,6 +86,8 @@ n_min <- min(rowSums(ab_local))          # o menor caixetal (jureia, 178 árvore
 sapply(rownames(ab_local), function(l) round(rarefacao(ab_local[l, ], n_min), 1))
 ```
 
+A Jureia foi o caixetal com **menos árvores** (178) e, mesmo assim, teve mais espécies. Com a rarefação, comparamos os três com 178 árvores cada:
+
 ```{r}
 #| fig-cap: "Curvas de rarefação dos três caixetais. A linha tracejada marca o tamanho do menor caixetal."
 #| fig-height: 4.5
@@ -95,6 +101,8 @@ for (l in rownames(ab_local)) {
 abline(v = n_min, lty = 2, col = "grey50")
 legend("bottomright", legend = names(cores), col = cores, lwd = 2, bty = "n")
 ```
+
+A riqueza **ainda não estabilizou** em nenhum caixetal (as curvas continuam subindo), e com o mesmo número de árvores a Jureia continua bem mais rica que chauas e retiro.
 
 ## 4. Quantas espécies faltam? Estimadores de riqueza
 
@@ -150,7 +158,36 @@ rbind(
 ) |> round(2)
 ```
 
-Se a beta **entre os caixetais** se aproxima de 3 (o número de locais), quase não há espécies em comum: cada caixetal funciona como uma comunidade diferente, apesar de todos serem dominados pela caixeta.
+A beta multiplicativa vai de 1 (todas as unidades iguais) até o número de unidades (nenhuma espécie em comum): até 5 dentro de cada caixetal e até 3 entre os caixetais. Se a beta **entre os caixetais** se aproxima de 3, quase não há espécies em comum: cada caixetal funciona como uma comunidade diferente, apesar de todos serem dominados pela caixeta.
+
+### Partição aditiva em dois níveis
+
+Como os valores máximos são diferentes, é mais fácil comparar os níveis pela **partição aditiva** (Lande 1996; Crist et al. 2003). A riqueza total (gama) é a soma de três partes: a riqueza média de uma parcela (alfa), as espécies que faltam numa parcela mas aparecem em outras parcelas do mesmo caixetal (beta 1) e as espécies que só aparecem em outros caixetais (beta 2):
+
+$$\gamma = \bar\alpha_{parcela} + \beta_1 + \beta_2$$
+
+```{r}
+alfa_parc  <- mean(rowSums(ab_parc > 0))    # média das 15 parcelas
+alfa_local <- mean(rowSums(ab_local > 0))   # média dos 3 caixetais
+gama       <- sum(colSums(ab_local) > 0)    # riqueza total
+
+part <- c(`alfa (parcela)`                     = alfa_parc,
+          `beta 1 (entre parcelas do caixetal)` = alfa_local - alfa_parc,
+          `beta 2 (entre caixetais)`            = gama - alfa_local)
+knitr::kable(cbind(especies = part, porcentagem = 100 * part / gama), digits = 1,
+             caption = "Partição aditiva da riqueza dos caixetais.")
+```
+
+```{r}
+#| fig-cap: "Partição aditiva da riqueza: quanto da riqueza total está dentro das parcelas, entre as parcelas de um caixetal e entre os caixetais."
+#| fig-height: 2.5
+pct <- 100 * part / gama
+par(mar = c(4, 1, 1, 1))
+b <- barplot(as.matrix(pct), horiz = TRUE, col = c("#78c2ad", "#2c7a5e", "#d95f02"),
+             xlab = "Porcentagem da riqueza total", border = "white")
+text(cumsum(pct) - pct / 2, b, paste0(c("alfa", "beta 1", "beta 2"), "\n", round(pct), "%"),
+     col = c("black", "white", "white"), font = 2)
+```
 
 ## 6. Exercícios
 
@@ -158,24 +195,27 @@ Se a beta **entre os caixetais** se aproxima de 3 (o número de locais), quase n
 ## Para entregar (EE7)
 
 1.  A curva do coletor das 15 parcelas se estabilizou? O que isso diz sobre a suficiência amostral?
-2.  Com o mesmo número de árvores (rarefação), a Jureia continua sendo o caixetal mais rico? A diferença em relação aos outros diminuiu?
+2.  Com o mesmo número de árvores (rarefação), a Jureia continua sendo o caixetal mais rico? A diferença em relação aos outros aumentou ou diminuiu? Por quê?
 3.  Quantas espécies os estimadores Chao 1 e Jackknife 1 sugerem que ainda faltam em cada caixetal? Qual deles você considera mais adequado para parcelas pequenas?
-4.  Compare a diversidade beta dentro de cada caixetal e entre os caixetais. Onde está a maior parte da diversidade da região?
+4.  Pela partição aditiva, onde está a maior parte da riqueza dos caixetais: dentro das parcelas, entre as parcelas de um caixetal ou entre os caixetais? Quantas espécies ocorrem nos três caixetais?
 5.  Como a padronização dos nomes (morfoespécies que podem ser a mesma espécie) afetaria a diversidade beta?
-6.  Escreva um parágrafo-síntese que una os resultados de estrutura, padrão espacial, similaridade e diversidade dos caixetais. Este parágrafo será o ponto de partida da discussão do relatório.
 :::
 
 ::: {.callout-note appearance="simple"}
 ## Para o relatório (formato de artigo)
 
-Esta prática gera a **Figura 5** (curvas de rarefação) e a **Tabela 5** (estimadores e partição da diversidade). O parágrafo-síntese do exercício 6 abre a discussão.
+Esta prática gera a **Figura 5** (curvas de rarefação) e a **Tabela 5** (riqueza observada, estimadores e partição da diversidade).
 :::
 
 ## Referências
 
 -   CHAO, A. Nonparametric estimation of the number of classes in a population. *Scandinavian Journal of Statistics*, v. 11, p. 265-270, 1984.
+-   CRIST, T. O.; VEECH, J. A.; GERING, J. C.; SUMMERVILLE, K. S. Partitioning species diversity across landscapes and regions: a hierarchical analysis of α, β, and γ diversity. *The American Naturalist*, v. 162, p. 734-743, 2003.
 -   GOTELLI, N. J.; COLWELL, R. K. Quantifying biodiversity: procedures and pitfalls in the measurement and comparison of species richness. *Ecology Letters*, v. 4, p. 379-391, 2001.
 -   HURLBERT, S. H. The nonconcept of species diversity: a critique and alternative parameters. *Ecology*, v. 52, p. 577-586, 1971.
+-   LANDE, R. Statistics and partitioning of species diversity, and similarity among multiple communities. *Oikos*, v. 76, p. 5-13, 1996.
 -   MAGURRAN, A. E. *Medindo a diversidade biológica*. Curitiba: Ed. UFPR, 2011.
+-   MARTINS, S. V. *Ecologia de Florestas Tropicais do Brasil*. 2. ed. Viçosa: Editora UFV, 2012.
+-   SCHILLING, A. C.; BATISTA, J. L. F.; COUTO, H. T. Z. Ausência de estabilização da curva de acumulação de espécies em florestas tropicais. *Ciência Florestal*, v. 22, n. 1, p. 101-111, 2012. DOI: [10.5902/198050985083](https://doi.org/10.5902/198050985083).
 -   WHITTAKER, R. H. Vegetation of the Siskiyou Mountains, Oregon and California. *Ecological Monographs*, v. 30, p. 279-338, 1960.
 -   VANIN, A. 1999. Dissertação de mestrado (dados caixeta). Dados disponíveis em: <https://ecor.ib.usp.br/doku.php?id=dados:dados-caixeta>.

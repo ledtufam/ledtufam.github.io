@@ -17,7 +17,7 @@ Duas perguntas diferentes, com ferramentas parecidas:
 Em ambos os casos, partimos de uma tabela **espécie × parcela**, montada com os dados **caixeta** (3 caixetais × 5 parcelas de 10 × 20 m).
 
 ::: {.callout-tip appearance="simple"}
-## Roteiro da aula prática (16/10 · EE5)
+## Roteiro da aula prática (EE5)
 
 1.  Montar a tabela 2 × 2 de um par de espécies e testar a associação à mão (seção 2);
 2.  Testar todos os pares de espécies com pelo menos 5 árvores (seção 3);

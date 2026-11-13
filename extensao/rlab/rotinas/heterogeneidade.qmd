@@ -14,7 +14,7 @@ Uma comunidade é mais **heterogênea** (ou diversa) quando tem **mais espécies
 Os caixetais são um ótimo exemplo: uma espécie, a caixeta, domina a comunidade. Como isso aparece nos índices?
 
 ::: {.callout-tip appearance="simple"}
-## Roteiro da aula prática (23/10 · EE6)
+## Roteiro da aula prática (EE6)
 
 1.  Calcular à mão, no R, os índices para um caixetal (seção 2);
 2.  Comparar os três caixetais com uma função (seção 3) e testar a diferença entre os índices de Shannon (seção 4);

@@ -12,7 +12,7 @@ order: 3
 Nesta rotina calculamos a **estrutura horizontal** (densidade, frequência, dominância e valor de importância) e a **estrutura diamétrica e vertical** dos caixetais do Vale do Ribeira, usando o mesmo banco da prática de [índices de agregação](indices-agregacao.qmd). Usamos só funções do R básico, para que cada passo da fórmula fique visível.
 
 ::: {.callout-tip appearance="simple"}
-## Roteiro da aula prática (09/10 · EE4)
+## Roteiro da aula prática (EE4)
 
 1.  Calcular os parâmetros de **uma espécie** à mão (seção 3) e conferir no Excel;
 2.  Generalizar o cálculo para todas as espécies com uma função (seção 4);

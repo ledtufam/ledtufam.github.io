@@ -14,7 +14,7 @@ Os indivíduos de uma espécie podem estar distribuídos no espaço de forma **a
 O que todos os índices precisam é de uma tabela com **quantas árvores de cada espécie há em cada parcela**.
 
 ::: {.callout-tip appearance="simple"}
-## Roteiro da aula prática (02/10 · EE3)
+## Roteiro da aula prática (EE3)
 
 1.  Preparar o RStudio e importar os dados **caixeta** (seção 0 e 1);
 2.  Calcular **à mão, no R**, os índices para uma espécie, passo a passo (seção 2);

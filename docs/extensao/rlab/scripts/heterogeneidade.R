@@ -5,7 +5,7 @@
 # ======================================================================
 
 
-# ---- Roteiro da aula prática (23/10 · EE6) ----
+# ---- Roteiro da aula prática (EE6) ----
 
 # ---- 1. Dados ----
 cx <- read.csv("dados/caixeta.csv")   # no seu projeto: read.csv("dados/caixeta.csv")

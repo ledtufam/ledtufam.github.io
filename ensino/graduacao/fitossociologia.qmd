@@ -41,30 +41,30 @@ categories: [Graduação, Engenharia Florestal]
 
 Em 2026.2, todas as aulas práticas usam **um único banco de dados aberto**: os levantamentos de **caixetais** (florestas paludosas dominadas pela caixeta, *Tabebuia cassinoides*) do Vale do Ribeira, SP, com 3 locais × 5 parcelas de 10 × 20 m (Vanin 1999; dados do curso [ecoR/USP](https://ecor.ib.usp.br/doku.php?id=dados:dados-caixeta)).
 
-Cada prática responde a uma pergunta sobre os caixetais e gera **uma tabela ou figura e um parágrafo** do relatório final. Nas oficinas de 06 e 13/11, essas peças são reunidas num **relatório em formato de artigo**, apresentado no seminário de 20/11 (EE8).
+Cada prática responde a uma pergunta sobre os caixetais e gera **tabelas e figuras** do relatório final. Nas oficinas, essas peças são reunidas num **relatório em formato de artigo**, apresentado no seminário final (EE8).
 
 <a href="/extensao/rlab/dados/caixeta.csv" download="caixeta.csv" class="btn btn-outline-success btn-sm"><i class="bi bi-table"></i> Baixar dados caixeta</a> <a href="/extensao/rlab/rotinas/primeiros-passos.qmd" class="btn btn-outline-success btn-sm"><i class="bi bi-play-circle"></i> Primeiros passos no R</a>
 
 ## Cronograma 2026.2
 
-Atualizado em 23/10/2026. T = teoria; P = prática. Material: <i class="bi bi-file-earmark-pdf"></i> slides da aula e <i class="bi bi-camera-video"></i> videoaula (Google Drive, acesso restrito aos alunos matriculados); <i class="bi bi-book"></i> leitura complementar; <i class="bi bi-code-slash"></i> rotina da prática no R Lab; <i class="bi bi-file-earmark-spreadsheet"></i> planilha Excel.
+Atualizado em 13/11/2026. As aulas estão em ordem; as datas são combinadas com a turma. T = teoria; P = prática. Material: <i class="bi bi-file-earmark-pdf"></i> slides da aula e <i class="bi bi-camera-video"></i> videoaula (Google Drive, acesso restrito aos alunos matriculados); <i class="bi bi-book"></i> leitura complementar; <i class="bi bi-code-slash"></i> rotina da prática no R Lab; <i class="bi bi-file-earmark-spreadsheet"></i> planilha Excel.
 
-| Data | Tipo | Tema | Atividade | Material |
-|-------|:----:|-----------------------------|:-----:|-----------------------------------|
-| 21/08 | T | Apresentação da disciplina. Introdução e importância da fitossociologia | | |
-| 28/08 | T/P | Comportamento das populações nas comunidades. Observações nas trilhas da UFAM | | |
-| 04/09 | T | Planejamento do inventário: instruções gerais | | |
-| 11/09 | P | Planejamento do inventário: elaboração | | |
-| 18/09 | P | Planejamento do inventário: seminário | EE1 | |
-| 25/09 | T | Métodos usados em levantamentos fitossociológicos | EE2 | |
-| 02/10 | P | Distribuição espacial de árvores | EE3 | <a href="/extensao/rlab/rotinas/indices-agregacao.qmd" title="Rotina: Índices de agregação"><i class="bi bi-code-slash"></i> Rotina</a> |
-| 09/10 | T/P | Parâmetros fitossociológicos (Excel e R) | EE4 | <a href="https://drive.google.com/file/d/1G9xlO-rtS6llbBjHWl23ZEd6Vw-NBklt/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="/extensao/rlab/rotinas/fitossociologia.qmd" title="Rotina: Parâmetros e estrutura"><i class="bi bi-code-slash"></i> Rotina</a> · <a href="/extensao/rlab/dados/parametros_fitossociologicos_caixeta.xlsx" download="parametros_fitossociologicos_caixeta.xlsx" title="Planilha Excel"><i class="bi bi-file-earmark-spreadsheet"></i> Excel</a> |
-| 16/10 | T/P | Índices de associação e similaridade | EE5 | <a href="https://drive.google.com/file/d/1PCP1_93yCjTNdpMLM1sYVFxqHfpEQGwy/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://drive.google.com/file/d/13TqOIrSAvrI2Blw_8igEBLrmR1ZPxjIx/view?usp=drive_link" target="_blank" title="Videoaula (Google Drive)"><i class="bi bi-camera-video"></i> Vídeo</a> · <a href="/extensao/rlab/rotinas/associacao-similaridade.qmd" title="Rotina: Associação e similaridade"><i class="bi bi-code-slash"></i> Rotina</a> |
-| 23/10 | T/P | Índices de heterogeneidade de comunidades | EE6 | <a href="https://drive.google.com/file/d/1omCQFWadTnW_ECbuwTV6ACyFSxOY3oWV/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://www.biotaneotropica.org.br/BN/article/view/435" target="_blank" title="Leitura: Melo (2008), Biota Neotropica"><i class="bi bi-book"></i> Leitura</a> · <a href="/extensao/rlab/rotinas/heterogeneidade.qmd" title="Rotina: Heterogeneidade"><i class="bi bi-code-slash"></i> Rotina</a> |
-| 30/10 | T/P | Diversidade da vegetação | EE7 | <a href="/extensao/rlab/rotinas/diversidade.qmd" title="Rotina: Rarefação e diversidade beta"><i class="bi bi-code-slash"></i> Rotina</a> |
-| 06/11 | P | Oficina: elaboração do relatório (formato de artigo) | | |
-| 13/11 | P | Oficina: elaboração do relatório (formato de artigo) | | |
-| 20/11 | T | Seminário: apresentação do relatório | EE8 | |
+| Aula | Tipo | Tema | Atividade | Material |
+|:-----:|:----:|-----------------------------|:-----:|-----------------------------------|
+| 1 | T | Apresentação da disciplina. Introdução e importância da fitossociologia | | |
+| 2 | T/P | Comportamento das populações nas comunidades. Observações nas trilhas da UFAM | | |
+| 3 | T | Planejamento do inventário: instruções gerais | | |
+| 4 | P | Planejamento do inventário: elaboração | | |
+| 5 | P | Planejamento do inventário: seminário | EE1 | |
+| 6 | T | Métodos usados em levantamentos fitossociológicos | EE2 | |
+| 7 | P | Distribuição espacial de árvores | EE3 | <a href="/extensao/rlab/rotinas/indices-agregacao.qmd" title="Rotina: Índices de agregação"><i class="bi bi-code-slash"></i> Rotina</a> |
+| 8 | T/P | Parâmetros fitossociológicos (Excel e R) | EE4 | <a href="https://drive.google.com/file/d/1G9xlO-rtS6llbBjHWl23ZEd6Vw-NBklt/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="/extensao/rlab/rotinas/fitossociologia.qmd" title="Rotina: Parâmetros e estrutura"><i class="bi bi-code-slash"></i> Rotina</a> · <a href="/extensao/rlab/dados/parametros_fitossociologicos_caixeta.xlsx" download="parametros_fitossociologicos_caixeta.xlsx" title="Planilha Excel"><i class="bi bi-file-earmark-spreadsheet"></i> Excel</a> |
+| 9 | T/P | Índices de associação e similaridade | EE5 | <a href="https://drive.google.com/file/d/1PCP1_93yCjTNdpMLM1sYVFxqHfpEQGwy/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://drive.google.com/file/d/13TqOIrSAvrI2Blw_8igEBLrmR1ZPxjIx/view?usp=drive_link" target="_blank" title="Videoaula (Google Drive)"><i class="bi bi-camera-video"></i> Vídeo</a> · <a href="/extensao/rlab/rotinas/associacao-similaridade.qmd" title="Rotina: Associação e similaridade"><i class="bi bi-code-slash"></i> Rotina</a> |
+| 10 | T/P | Índices de heterogeneidade de comunidades | EE6 | <a href="https://drive.google.com/file/d/1omCQFWadTnW_ECbuwTV6ACyFSxOY3oWV/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://www.biotaneotropica.org.br/BN/article/view/435" target="_blank" title="Leitura: Melo (2008), Biota Neotropica"><i class="bi bi-book"></i> Leitura</a> · <a href="/extensao/rlab/rotinas/heterogeneidade.qmd" title="Rotina: Heterogeneidade"><i class="bi bi-code-slash"></i> Rotina</a> |
+| 11 | T/P | Diversidade da vegetação | EE7 | <a href="https://drive.google.com/file/d/1hWphtS4-9Qt-cYyWef-MI9bteub2rVF2/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://doi.org/10.5902/198050985083" target="_blank" title="Leitura: Schilling et al. (2012), Ciência Florestal"><i class="bi bi-book"></i> Leitura</a> · <a href="/extensao/rlab/rotinas/diversidade.qmd" title="Rotina: Rarefação e diversidade beta"><i class="bi bi-code-slash"></i> Rotina</a> |
+| 12 | P | Oficina: elaboração do relatório (formato de artigo) | | |
+| 13 | P | Oficina: elaboração do relatório (formato de artigo) | | |
+| 14 | T | Seminário: apresentação do relatório | EE8 | |
 
 : {.striped .hover}
 
@@ -79,7 +79,7 @@ Cada prática alimenta uma parte do relatório final:
 | Parâmetros (EE4) | Quem domina cada caixetal? Como é a estrutura diamétrica? | Tabela 2 e Figura 2 |
 | Associação e similaridade (EE5) | Quais espécies ocorrem juntas? Os caixetais são parecidos? | Tabela 3 e Figura 3 |
 | Heterogeneidade (EE6) | Qual caixetal é mais diverso? Qual o peso da caixeta? | Tabela 4 e Figura 4 |
-| Diversidade (EE7) | A amostragem foi suficiente? Onde está a diversidade: dentro ou entre os caixetais? | Tabela 5, Figura 5 e parágrafo-síntese |
+| Diversidade (EE7) | A amostragem foi suficiente? Onde está a diversidade: dentro ou entre os caixetais? | Tabela 5 e Figura 5 |
 | Oficinas | Como juntar tudo numa história? | Introdução, Discussão, Resumo |
 
 ::: {.callout-tip appearance="simple"}
