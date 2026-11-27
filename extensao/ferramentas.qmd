@@ -47,3 +47,40 @@ Dados de herbário não são um monitoramento fenológico: o esforço de coleta 
 ### Como citar
 
 LEDT/UFAM. *FenoTree: calendários fenológicos a partir de exsicatas*. Versão 1.2.0. Laboratório de Ecologia e Dendrologia Tropical, Universidade Federal do Amazonas, 2026. Disponível em: <https://ledtufam.shinyapps.io/fenotree/>. Dados: rede speciesLink (CRIA).
+
+## LeafGM {#leafgm}
+
+::: grid
+::: {.g-col-12 .g-col-md-3}
+[![](/assets/images/logos/leafgm_logo.png){width=170 fig-align="center" fig-alt="Logo do LeafGM"}](https://ledtufam.shinyapps.io/LeafGM/){target="_blank"}
+:::
+
+::: {.g-col-12 .g-col-md-9}
+**Morfometria geométrica de folhas a partir de exsicatas digitalizadas.**
+
+No LeafGM, você carrega imagens de exsicatas, extrai o contorno das folhas ou folíolos com alguns cliques e obtém as variáveis de forma por **Análise Elíptica de Fourier** (EFA). O app também faz a PCA, o morfoespaço e a análise discriminante, e exporta os contornos e coeficientes para outras análises.
+
+<a href="https://ledtufam.shinyapps.io/LeafGM/" target="_blank" class="btn btn-success btn-sm"><i class="bi bi-box-arrow-up-right"></i> Abrir o LeafGM</a>
+:::
+:::
+
+::: {.callout-note appearance="simple" icon="false"}
+**Idiomas:** português, inglês e espanhol \| **Feito em:** R (Shiny) \| **Tutorial:** disponível em PDF na aba Sobre do app
+:::
+
+### Como funciona
+
+| Etapa | O que fazer |
+|---------------------|---------------------------------------------------|
+| 1. Extrair folhas | Carregar as exsicatas, clicar na folha, marcar a base e o ápice e salvar o contorno |
+| 2. Folhas salvas | Conferir a galeria de contornos alinhados e salvar a sessão para continuar depois |
+| 3. Análise de forma | Poder harmônico, reconstrução dos contornos, PCA e morfoespaço, LDA validada por espécime |
+| 4. Exportar | Coeficientes EFA, escores da PCA, contornos x,y, arquivo TPS e arquivo para o Momocs |
+
+### Cuidados na interpretação
+
+O LeafGM analisa **só a forma**: os contornos são centralizados, alinhados da base ao ápice e padronizados pelo tamanho, sem usar a régua da exsicata. Folhas sobrepostas ou dobradas devem ser evitadas ou marcadas para filtrar depois, e folhas do mesmo ramo não são independentes, por isso a validação deixa o espécime inteiro de fora.
+
+### Como citar
+
+LEDT/UFAM. *LeafGM: morfometria geométrica de folhas a partir de exsicatas*. Laboratório de Ecologia e Dendrologia Tropical, Universidade Federal do Amazonas, 2026. Disponível em: <https://ledtufam.shinyapps.io/LeafGM/>. Métodos: Kuhl & Giardina (1982); Bonhomme et al. (2014).

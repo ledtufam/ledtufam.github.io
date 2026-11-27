@@ -2,6 +2,8 @@
   {
     "listing": "/index.html",
     "items": [
+      "/divulgacao/posts/2026-11-27-leafgm/index.html",
+      "/divulgacao/posts/2026-11-27-pace-guias-da-floresta/index.html",
       "/divulgacao/posts/2026-10-23-fenotree/index.html",
       "/divulgacao/posts/2026-10-01-site-novo/index.html"
     ]
@@ -25,6 +27,8 @@
   {
     "listing": "/divulgacaocientifica.html",
     "items": [
+      "/divulgacao/posts/2026-11-27-leafgm/index.html",
+      "/divulgacao/posts/2026-11-27-pace-guias-da-floresta/index.html",
       "/divulgacao/posts/2026-10-23-fenotree/index.html",
       "/divulgacao/posts/2026-10-01-site-novo/index.html"
     ]
@@ -35,8 +39,7 @@
       "/ensino/graduacao/fitossociologia.html",
       "/ensino/graduacao/dendrologiatropical.html",
       "/ensino/graduacao/ecologiaflorestal.html",
-      "/ensino/graduacao/sementesflorestais.html",
-      "/ensino/graduacao/dendrologia/prancha-instagram.html"
+      "/ensino/graduacao/sementesflorestais.html"
     ]
   }
 ]

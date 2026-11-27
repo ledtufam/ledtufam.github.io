@@ -37,7 +37,7 @@ website:
           - href: extensao/rlab/index.html
             text: "R Lab (PT)"
           - href: extensao/ferramentas.html
-            text: "Tools – FenoTree (PT)"
+            text: "Tools (PT)"
           - href: divulgacaocientifica.html
             text: "Science communication (PT)"
       - href: en/selecoes.qmd

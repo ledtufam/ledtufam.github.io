@@ -47,24 +47,24 @@ Cada prática responde a uma pergunta sobre os caixetais e gera **tabelas e figu
 
 ## Cronograma 2026.2
 
-Atualizado em 13/11/2026. As aulas estão em ordem; as datas são combinadas com a turma. T = teoria; P = prática. Material: <i class="bi bi-file-earmark-pdf"></i> slides da aula e <i class="bi bi-camera-video"></i> videoaula (Google Drive, acesso restrito aos alunos matriculados); <i class="bi bi-book"></i> leitura complementar; <i class="bi bi-code-slash"></i> rotina da prática no R Lab; <i class="bi bi-file-earmark-spreadsheet"></i> planilha Excel.
+Atualizado em 27/11/2026. As aulas estão em ordem; as datas são combinadas com a turma. T = teoria; P = prática. Material: <i class="bi bi-file-earmark-pdf"></i> slides da aula e <i class="bi bi-camera-video"></i> videoaula (Google Drive, acesso restrito aos alunos matriculados); <i class="bi bi-book"></i> leitura complementar; <i class="bi bi-code-slash"></i> rotina da prática no R Lab; <i class="bi bi-file-earmark-spreadsheet"></i> planilha Excel.
 
 | Aula | Tipo | Tema | Atividade | Material |
 |:-----:|:----:|-----------------------------|:-----:|-----------------------------------|
-| 1 | T | Apresentação da disciplina. Introdução e importância da fitossociologia | | |
-| 2 | T/P | Comportamento das populações nas comunidades. Observações nas trilhas da UFAM | | |
-| 3 | T | Planejamento do inventário: instruções gerais | | |
+| 1 | T | Apresentação da disciplina. Introdução e importância da fitossociologia | | <a href="https://drive.google.com/file/d/1K_VcsBXAmjQJNC7Fg92Fu8wC3Yw_wdha/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://drive.google.com/file/d/1OKwmlrhrLoh2qjXWdIojxngOriZtXfCl/view?usp=drive_link" target="_blank" title="Leitura (Google Drive)"><i class="bi bi-book"></i> Leitura 1</a> · <a href="https://acsa.revistas.ufcg.edu.br/acsa/index.php/ACSA/article/view/449" target="_blank" title="Leitura: Chaves et al. (2013), Agropecuária Científica no Semiárido"><i class="bi bi-book"></i> Leitura 2</a> |
+| 2 | T/P | Comportamento das populações nas comunidades. Observações nas trilhas da UFAM | | <a href="https://drive.google.com/file/d/1vjE3S6f4iDTsfZNLGDHx862nQXicmaDO/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> |
+| 3 | T | Planejamento do inventário: instruções gerais | | <a href="https://drive.google.com/file/d/1cPy92A5zrIT8PGnd0sMj-TaowV2SEQ87/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> |
 | 4 | P | Planejamento do inventário: elaboração | | |
 | 5 | P | Planejamento do inventário: seminário | EE1 | |
 | 6 | T | Métodos usados em levantamentos fitossociológicos | EE2 | |
 | 7 | P | Distribuição espacial de árvores | EE3 | <a href="/extensao/rlab/rotinas/indices-agregacao.qmd" title="Rotina: Índices de agregação"><i class="bi bi-code-slash"></i> Rotina</a> |
-| 8 | T/P | Parâmetros fitossociológicos (Excel e R) | EE4 | <a href="https://drive.google.com/file/d/1G9xlO-rtS6llbBjHWl23ZEd6Vw-NBklt/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="/extensao/rlab/rotinas/fitossociologia.qmd" title="Rotina: Parâmetros e estrutura"><i class="bi bi-code-slash"></i> Rotina</a> · <a href="/extensao/rlab/dados/parametros_fitossociologicos_caixeta.xlsx" download="parametros_fitossociologicos_caixeta.xlsx" title="Planilha Excel"><i class="bi bi-file-earmark-spreadsheet"></i> Excel</a> |
+| 8 | T/P | Parâmetros fitossociológicos (Excel e R) | EE4 | <a href="https://drive.google.com/file/d/1G9xlO-rtS6llbBjHWl23ZEd6Vw-NBklt/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://www.scielo.br/j/aa/a/MTgGdvZmwFDMn7PPhSjYzKk/?lang=pt" target="_blank" title="Leitura: Oliveira &amp; Amaral (2004), Acta Amazonica"><i class="bi bi-book"></i> Leitura</a> · <a href="/extensao/rlab/rotinas/fitossociologia.qmd" title="Rotina: Parâmetros e estrutura"><i class="bi bi-code-slash"></i> Rotina</a> · <a href="/extensao/rlab/dados/parametros_fitossociologicos_caixeta.xlsx" download="parametros_fitossociologicos_caixeta.xlsx" title="Planilha Excel"><i class="bi bi-file-earmark-spreadsheet"></i> Excel</a> |
 | 9 | T/P | Índices de associação e similaridade | EE5 | <a href="https://drive.google.com/file/d/1PCP1_93yCjTNdpMLM1sYVFxqHfpEQGwy/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://drive.google.com/file/d/13TqOIrSAvrI2Blw_8igEBLrmR1ZPxjIx/view?usp=drive_link" target="_blank" title="Videoaula (Google Drive)"><i class="bi bi-camera-video"></i> Vídeo</a> · <a href="/extensao/rlab/rotinas/associacao-similaridade.qmd" title="Rotina: Associação e similaridade"><i class="bi bi-code-slash"></i> Rotina</a> |
 | 10 | T/P | Índices de heterogeneidade de comunidades | EE6 | <a href="https://drive.google.com/file/d/1omCQFWadTnW_ECbuwTV6ACyFSxOY3oWV/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://www.biotaneotropica.org.br/BN/article/view/435" target="_blank" title="Leitura: Melo (2008), Biota Neotropica"><i class="bi bi-book"></i> Leitura</a> · <a href="/extensao/rlab/rotinas/heterogeneidade.qmd" title="Rotina: Heterogeneidade"><i class="bi bi-code-slash"></i> Rotina</a> |
-| 11 | T/P | Diversidade da vegetação | EE7 | <a href="https://drive.google.com/file/d/1hWphtS4-9Qt-cYyWef-MI9bteub2rVF2/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://doi.org/10.5902/198050985083" target="_blank" title="Leitura: Schilling et al. (2012), Ciência Florestal"><i class="bi bi-book"></i> Leitura</a> · <a href="/extensao/rlab/rotinas/diversidade.qmd" title="Rotina: Rarefação e diversidade beta"><i class="bi bi-code-slash"></i> Rotina</a> |
+| 11 | T/P | Diversidade da vegetação | EE7 | <a href="https://drive.google.com/file/d/1hWphtS4-9Qt-cYyWef-MI9bteub2rVF2/view?usp=drive_link" target="_blank" title="Slides da aula (Google Drive)"><i class="bi bi-file-earmark-pdf"></i> Aula</a> · <a href="https://periodicos.ufsm.br/cienciaflorestal/article/view/5083" target="_blank" title="Leitura: Schilling et al. (2012), Ciência Florestal"><i class="bi bi-book"></i> Leitura</a> · <a href="/extensao/rlab/rotinas/diversidade.qmd" title="Rotina: Rarefação e diversidade beta"><i class="bi bi-code-slash"></i> Rotina</a> |
 | 12 | P | Oficina: elaboração do relatório (formato de artigo) | | |
 | 13 | P | Oficina: elaboração do relatório (formato de artigo) | | |
-| 14 | T | Seminário: apresentação do relatório | EE8 | |
+| 14 | T | Seminário: apresentação do relatório (presencial ou on-line) | EE8 | <a href="#ee8" title="Instruções do EE8"><i class="bi bi-info-circle"></i> Instruções</a> · <a href="/assets/modelos/FGD320_Modelo_Relatorio_EE8.docx" download title="Modelo do relatório (Word)"><i class="bi bi-file-earmark-word"></i> Modelo</a> |
 
 : {.striped .hover}
 
@@ -87,7 +87,39 @@ Cada prática alimenta uma parte do relatório final:
 
 **Título** · **Resumo** (até 250 palavras) · **Introdução** (o que são caixetais; por que estudar sua estrutura; objetivo) · **Material e métodos** (área e dados; tratamento dos dados; análises, com os pacotes e a versão do R) · **Resultados** (Tabelas 1-5 e Figuras 2-5) · **Discussão** (compare com a literatura) · **Conclusões** · **Referências** · **Material suplementar** (o script em R usado).
 
-Cada estudante entrega também o **script** que gera todas as tabelas e figuras, para que qualquer pessoa consiga reproduzir os resultados.
+Cada dupla entrega também o **script** que gera todas as tabelas e figuras, para que qualquer pessoa consiga reproduzir os resultados.
+:::
+
+## EE8: relatório final e seminário {#ee8}
+
+O EE8 é feito **em dupla** e tem duas partes, com o mesmo peso:
+
+1.  **Relatório em formato de artigo (50%)**, escrito no modelo abaixo, com as Tabelas 1 a 5 e as Figuras 2 a 5 das práticas EE3 a EE7. Entregue o arquivo do relatório (.docx ou .pdf) e o script em R (.R) antes do seminário.
+2.  **Seminário (50%)**: apresentação de **20 minutos**, seguida de **10 minutos** de perguntas. As duas integrantes apresentam. O seminário pode ser **on-line** (Google Meet), conforme a liberação da UFAM por causa da fumaça em Manaus: a dupla compartilha a tela com os slides e as duas mantêm a câmera e o microfone funcionando.
+
+<a href="/assets/modelos/FGD320_Modelo_Relatorio_EE8.docx" download class="btn btn-success btn-sm"><i class="bi bi-file-earmark-word"></i> Baixar modelo do relatório</a>
+
+::: {.callout-note appearance="simple" collapse="true"}
+## Como o EE8 será avaliado
+
+| Relatório (50%) | Seminário (50%) |
+|----------------------------------|----------------------------------|
+| Segue o modelo e a estrutura pedida | Domínio do conteúdo |
+| Introdução com contexto e objetivo claros | Organização e clareza dos slides |
+| Material e métodos completo (dados, tratamento, análises, R) | Uso do tempo (20 minutos) |
+| Tabelas e figuras corretas, numeradas e citadas no texto | Respostas às perguntas |
+| Discussão com literatura e limitações | Participação equilibrada da dupla |
+| Resumo e conclusões coerentes com os resultados | |
+| Referências citadas no texto e na norma ABNT | |
+| Script em R que roda do início ao fim | |
+
+: {.striped}
+:::
+
+::: {.callout-tip appearance="simple" collapse="true"}
+## Sugestão de roteiro para os slides
+
+Título e autoras · Contexto e objetivo (1 a 2 slides) · Área de estudo e métodos (2 slides) · Resultados: um slide por pergunta (EE3 a EE7) · Discussão e conclusões (2 slides) · Referências. Use as mesmas tabelas e figuras do relatório, com pouco texto.
 :::
 
 ## Bibliografia

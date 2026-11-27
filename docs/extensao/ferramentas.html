@@ -149,7 +149,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="../extensao/ferramentas.html">
- <span class="dropdown-text">Ferramentas (FenoTree)</span></a>
+ <span class="dropdown-text">Ferramentas</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../divulgacaocientifica.html">
@@ -240,6 +240,12 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#o-que-o-fenotree-faz" id="toc-o-que-o-fenotree-faz" class="nav-link" data-scroll-target="#o-que-o-fenotree-faz">O que o FenoTree faz</a></li>
   <li><a href="#cuidados-na-interpretação" id="toc-cuidados-na-interpretação" class="nav-link" data-scroll-target="#cuidados-na-interpretação">Cuidados na interpretação</a></li>
   <li><a href="#como-citar" id="toc-como-citar" class="nav-link" data-scroll-target="#como-citar">Como citar</a></li>
+  </ul></li>
+  <li><a href="#leafgm" id="toc-leafgm" class="nav-link" data-scroll-target="#leafgm">LeafGM</a>
+  <ul class="collapse">
+  <li><a href="#como-funciona" id="toc-como-funciona" class="nav-link" data-scroll-target="#como-funciona">Como funciona</a></li>
+  <li><a href="#cuidados-na-interpretação-1" id="toc-cuidados-na-interpretação-1" class="nav-link" data-scroll-target="#cuidados-na-interpretação-1">Cuidados na interpretação</a></li>
+  <li><a href="#como-citar-1" id="toc-como-citar-1" class="nav-link" data-scroll-target="#como-citar-1">Como citar</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -351,6 +357,74 @@ ul.task-list li input[type="checkbox"] {
 <section id="como-citar" class="level3">
 <h3 class="anchored" data-anchor-id="como-citar">Como citar</h3>
 <p>LEDT/UFAM. <em>FenoTree: calendários fenológicos a partir de exsicatas</em>. Versão 1.2.0. Laboratório de Ecologia e Dendrologia Tropical, Universidade Federal do Amazonas, 2026. Disponível em: <a href="https://ledtufam.shinyapps.io/fenotree/" class="uri">https://ledtufam.shinyapps.io/fenotree/</a>. Dados: rede speciesLink (CRIA).</p>
+</section>
+</section>
+<section id="leafgm" class="level2">
+<h2 class="anchored" data-anchor-id="leafgm">LeafGM</h2>
+<div class="grid">
+<div class="g-col-12 g-col-md-3">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="https://ledtufam.shinyapps.io/LeafGM/" target="_blank"><img src="..\assets/images/logos/leafgm_logo.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Logo do LeafGM" width="170"></a></p>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-9">
+<p><strong>Morfometria geométrica de folhas a partir de exsicatas digitalizadas.</strong></p>
+<p>No LeafGM, você carrega imagens de exsicatas, extrai o contorno das folhas ou folíolos com alguns cliques e obtém as variáveis de forma por <strong>Análise Elíptica de Fourier</strong> (EFA). O app também faz a PCA, o morfoespaço e a análise discriminante, e exporta os contornos e coeficientes para outras análises.</p>
+<p><a href="https://ledtufam.shinyapps.io/LeafGM/" target="_blank" class="btn btn-success btn-sm"><i class="bi bi-box-arrow-up-right"></i> Abrir o LeafGM</a></p>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Idiomas:</strong> português, inglês e espanhol | <strong>Feito em:</strong> R (Shiny) | <strong>Tutorial:</strong> disponível em PDF na aba Sobre do app</p>
+</div>
+</div>
+</div>
+<section id="como-funciona" class="level3">
+<h3 class="anchored" data-anchor-id="como-funciona">Como funciona</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 29%">
+<col style="width: 70%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Etapa</th>
+<th>O que fazer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Extrair folhas</td>
+<td>Carregar as exsicatas, clicar na folha, marcar a base e o ápice e salvar o contorno</td>
+</tr>
+<tr class="even">
+<td>2. Folhas salvas</td>
+<td>Conferir a galeria de contornos alinhados e salvar a sessão para continuar depois</td>
+</tr>
+<tr class="odd">
+<td>3. Análise de forma</td>
+<td>Poder harmônico, reconstrução dos contornos, PCA e morfoespaço, LDA validada por espécime</td>
+</tr>
+<tr class="even">
+<td>4. Exportar</td>
+<td>Coeficientes EFA, escores da PCA, contornos x,y, arquivo TPS e arquivo para o Momocs</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="cuidados-na-interpretação-1" class="level3">
+<h3 class="anchored" data-anchor-id="cuidados-na-interpretação-1">Cuidados na interpretação</h3>
+<p>O LeafGM analisa <strong>só a forma</strong>: os contornos são centralizados, alinhados da base ao ápice e padronizados pelo tamanho, sem usar a régua da exsicata. Folhas sobrepostas ou dobradas devem ser evitadas ou marcadas para filtrar depois, e folhas do mesmo ramo não são independentes, por isso a validação deixa o espécime inteiro de fora.</p>
+</section>
+<section id="como-citar-1" class="level3">
+<h3 class="anchored" data-anchor-id="como-citar-1">Como citar</h3>
+<p>LEDT/UFAM. <em>LeafGM: morfometria geométrica de folhas a partir de exsicatas</em>. Laboratório de Ecologia e Dendrologia Tropical, Universidade Federal do Amazonas, 2026. Disponível em: <a href="https://ledtufam.shinyapps.io/LeafGM/" class="uri">https://ledtufam.shinyapps.io/LeafGM/</a>. Métodos: Kuhl &amp; Giardina (1982); Bonhomme et al.&nbsp;(2014).</p>
 
 
 </section>

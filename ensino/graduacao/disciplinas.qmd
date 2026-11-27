@@ -4,6 +4,7 @@ listing:
   contents:
     - "*.qmd"
     - "!disciplinas.qmd"
+    - "!dendrologia/*.qmd"
   type: grid
   grid-columns: 2
   sort: "title"

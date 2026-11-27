@@ -216,6 +216,6 @@ Esta prática gera a **Figura 5** (curvas de rarefação) e a **Tabela 5** (riqu
 -   LANDE, R. Statistics and partitioning of species diversity, and similarity among multiple communities. *Oikos*, v. 76, p. 5-13, 1996.
 -   MAGURRAN, A. E. *Medindo a diversidade biológica*. Curitiba: Ed. UFPR, 2011.
 -   MARTINS, S. V. *Ecologia de Florestas Tropicais do Brasil*. 2. ed. Viçosa: Editora UFV, 2012.
--   SCHILLING, A. C.; BATISTA, J. L. F.; COUTO, H. T. Z. Ausência de estabilização da curva de acumulação de espécies em florestas tropicais. *Ciência Florestal*, v. 22, n. 1, p. 101-111, 2012. DOI: [10.5902/198050985083](https://doi.org/10.5902/198050985083).
+-   SCHILLING, A. C.; BATISTA, J. L. F.; COUTO, H. T. Z. Ausência de estabilização da curva de acumulação de espécies em florestas tropicais. *Ciência Florestal*, v. 22, n. 1, p. 101-111, 2012. Disponível em: <https://periodicos.ufsm.br/cienciaflorestal/article/view/5083>.
 -   WHITTAKER, R. H. Vegetation of the Siskiyou Mountains, Oregon and California. *Ecological Monographs*, v. 30, p. 279-338, 1960.
 -   VANIN, A. 1999. Dissertação de mestrado (dados caixeta). Dados disponíveis em: <https://ecor.ib.usp.br/doku.php?id=dados:dados-caixeta>.

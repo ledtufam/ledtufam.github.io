@@ -6,6 +6,18 @@ toc: false
 O LEDT leva o conhecimento sobre as árvores e florestas amazônicas para além da sala de aula, com materiais abertos, formação em análise de dados e ações com a comunidade.
 
 ::: grid
+::: {.g-col-12}
+::: {.card .h-100}
+::: card-body
+### <i class="bi bi-binoculars"></i> Projeto de extensão: Guias da Floresta (PACE 2027)
+
+Formação em identificação dendrológica para quem apresenta e ensina a floresta em Manaus: monitores e guias de parques e áreas verdes, guias de turismo, educadores ambientais, professores da rede pública e moradores do entorno. As atividades acontecem no fragmento florestal do campus da UFAM. Projeto aprovado no PACE 2027 (Edital nº 002/2027, PROEXT/UFAM).
+
+[Ler a notícia](divulgacao/posts/2026-11-27-pace-guias-da-floresta/index.qmd){.btn .btn-outline-success .btn-sm}
+:::
+:::
+:::
+
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card .h-100}
 ::: card-body
@@ -21,11 +33,11 @@ Rotinas em R comentadas e reprodutíveis para fitossociologia, espectroscopia NI
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card .h-100}
 ::: card-body
-### <i class="bi bi-flower1"></i> Ferramentas: FenoTree
+### <i class="bi bi-flower1"></i> Ferramentas: FenoTree e LeafGM
 
-Aplicativo on-line do LEDT que monta calendários de floração e frutificação de árvores a partir das exsicatas da rede speciesLink. Não é preciso instalar nada.
+Aplicativos on-line do LEDT, sem instalar nada. O **FenoTree** monta calendários de floração e frutificação a partir das exsicatas da rede speciesLink. O **LeafGM** extrai o contorno das folhas em exsicatas digitalizadas e analisa a forma por morfometria geométrica.
 
-[Conhecer o FenoTree](extensao/ferramentas.qmd){.btn .btn-outline-success .btn-sm} [Abrir o app](https://ledtufam.shinyapps.io/fenotree/){.btn .btn-outline-success .btn-sm target="_blank"}
+[Conhecer as ferramentas](extensao/ferramentas.qmd){.btn .btn-outline-success .btn-sm} [Abrir o FenoTree](https://ledtufam.shinyapps.io/fenotree/){.btn .btn-outline-success .btn-sm target="_blank"} [Abrir o LeafGM](https://ledtufam.shinyapps.io/LeafGM/){.btn .btn-outline-success .btn-sm target="_blank"}
 :::
 :::
 :::

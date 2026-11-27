@@ -1,0 +1,22 @@
+---
+title: "LeafGM: morfometria geométrica de folhas a partir de exsicatas"
+description: "Novo aplicativo do LEDT, on-line e gratuito, que extrai o contorno das folhas em exsicatas digitalizadas e analisa a forma por Análise Elíptica de Fourier."
+date: 2026-11-27
+categories: [Notícias, Ferramentas]
+image: ../../../assets/images/logos/leafgm_logo.png
+---
+
+[![](../../../assets/images/logos/leafgm_logo.png){width=160 fig-align="center" fig-alt="Logo do LeafGM"}](https://ledtufam.shinyapps.io/LeafGM/){target="_blank"}
+
+A forma das folhas ajuda a separar espécies parecidas, mas medir essa forma em centenas de exsicatas dá trabalho. Para isso, o LEDT lançou o **LeafGM**, um aplicativo on-line e gratuito de **morfometria geométrica de folhas a partir de exsicatas digitalizadas**. Funciona direto no navegador, sem instalar nada.
+
+## Como funciona
+
+1.  Carregue as imagens das exsicatas;
+2.  clique na folha para extrair o contorno e marque a base e o ápice;
+3.  o LeafGM alinha os contornos e calcula as variáveis de forma por **Análise Elíptica de Fourier**;
+4.  veja a PCA, o morfoespaço e a análise discriminante, e exporte os resultados (CSV, TPS e arquivo para o Momocs).
+
+O app está em **português, inglês e espanhol** e tem um tutorial em PDF na aba Sobre.
+
+<a href="https://ledtufam.shinyapps.io/LeafGM/" target="_blank" class="btn btn-success btn-sm"><i class="bi bi-box-arrow-up-right"></i> Abrir o LeafGM</a> <a href="../../../extensao/ferramentas.qmd#leafgm" class="btn btn-outline-success btn-sm"><i class="bi bi-info-circle"></i> Saiba mais</a>

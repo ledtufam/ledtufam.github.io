@@ -38,7 +38,7 @@ website:
           - href: extensao/rlab/index.qmd
             text: "R Lab"
           - href: extensao/ferramentas.qmd
-            text: "Ferramentas (FenoTree)"
+            text: "Ferramentas"
           - href: divulgacaocientifica.qmd
             text: "Divulgação científica"
       - href: selecoes.qmd
