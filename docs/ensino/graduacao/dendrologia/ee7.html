@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EE7 Caça às famílias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800&family=Fira+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: field sheet, calm and practical, for a group of students in the forest
+   IDEA: a clipboard field form (ficha de campo) with ten numbered finds
+   PICTURE: the working form itself, a progress counter of families found
+   COLOUR and TYPE: forest green ground for the header, white sheet, orange for the stations; Bitter + Fira Sans
+   LAYOUT: one calm column, sticky header with timer, one card per tree */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f1,#0f1510);--card:light-dark(#ffffff,#18211a);--ink:light-dark(#1a1a1a,#e9efe6);--mute:light-dark(#5b6458,#a9b5a4);--g:light-dark(#275317,#8fd06f);--gf:#275317;--gl:light-dark(#e6f4e2,#1f3019);--o:light-dark(#c04f15,#ff9a5c);--ol:light-dark(#fce8dc,#3a2216);--line:light-dark(#cfd8ca,#2f3d2b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Fira Sans',system-ui,sans-serif;overflow-x:clip}
+header{background:var(--gf);color:#fff;padding:18px max(5vw,16px) 16px}
+header small{color:#cfebc8;font-size:13px}
+h1{font-family:Bitter,Georgia,serif;font-size:32px;line-height:1.05;margin:4px 0 6px;text-wrap:balance}
+header p{margin:0;color:#e6f4e2;max-width:60ch}
+main{max-width:720px;margin:0 auto;padding:16px max(4vw,14px) 60px}
+.card{background:var(--card);border-radius:14px;padding:14px 16px;margin:0 0 14px;box-shadow:0 1px 0 var(--line)}
+label{display:block;font-weight:500;margin:0 0 6px}
+.groups{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+button,select,input,textarea{font:inherit;color:inherit}
+.gbtn{min-height:52px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:700;font-size:20px;cursor:pointer}
+.gbtn[aria-pressed=true]{background:var(--gf);color:#fff;border-color:var(--gf)}
+input[type=text],textarea,select{width:100%;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);padding:9px 11px;font-size:16px}
+textarea{min-height:44px;resize:vertical}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+.route{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 2px}
+.route .st{font-family:Bitter,serif;font-weight:800;color:var(--o);background:var(--ol);border-radius:10px;padding:6px 12px;font-size:18px;border:0;cursor:pointer;min-height:44px}
+.route .st[aria-current=true]{background:var(--o);color:#fff}
+.route .st.done::after{content:" ✓";font-family:'Fira Sans'}
+.route .ar{color:var(--mute)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:22px;background:var(--card);border-radius:12px;padding:6px 14px;min-width:96px;text-align:center}
+.timer.low{color:var(--o)}
+.btn{min-height:44px;border-radius:12px;border:0;background:var(--gl);color:var(--g);font-weight:700;padding:0 16px;cursor:pointer}
+.btn.main{background:var(--gf);color:#fff}
+.sthead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:8px 0 10px}
+.sthead h2{font-family:Bitter,serif;font-size:28px;color:var(--o);margin:0}
+.sthead span{color:var(--mute);font-size:14px;text-align:right}
+.tree{border-left:0;position:relative}
+.tree .tl{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.tree .L{font-family:Bitter,serif;font-weight:800;font-size:30px;color:var(--g);width:38px;text-align:center}
+.tree .id{font-weight:700;font-size:20px;letter-spacing:.02em}
+.tree .hint{color:var(--mute);font-size:13px}
+.ev{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:8px}
+.note{color:var(--mute);font-size:14px}
+.out{white-space:pre-wrap;background:var(--gl);border-radius:10px;padding:10px 12px;font-size:14px;max-height:260px;overflow:auto}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--gf);color:#fff;padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}
+.rules li{margin-bottom:4px}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+@media(max-width:420px){h1{font-size:28px}.gbtn{font-size:18px}}
+</style>
+</head>
+<body>
+<header>
+  <small>FGD921 · Dendrologia Tropical · INPA, 01/12/2026</small>
+  <h1>EE7: caça às famílias</h1>
+  <p>Encontrem nas trilhas 10 famílias diferentes e provem cada uma com 2 evidências vistas na árvore e 1 foto.</p>
+</header>
+<main>
+  <section class="card">
+    <label>Qual é o seu grupo?</label>
+    <div class="groups" id="groups"></div>
+    <div style="margin-top:12px">
+      <label for="names">Integrantes</label>
+      <input type="text" id="names" placeholder="Nomes separados por vírgula" autocomplete="off">
+    </div>
+  </section>
+  <div id="play" hidden>
+    <div class="bar"><div class="timer" id="count">0/10</div><span class="note">famílias diferentes registradas</span></div>
+    <div id="list"></div>
+    <div class="card">
+      <h3 style="margin:0 0 6px;font-family:Bitter,serif;color:var(--g)">Entregar</h3>
+      <p class="note" style="margin:0 0 10px">Toque em copiar, cole no WhatsApp da professora e mande junto as 10 fotos, na ordem (foto 1, foto 2...).</p>
+      <button class="btn main" id="copy">Copiar respostas</button>
+      <div class="out" id="out" style="margin-top:10px"></div>
+    </div>
+  </div>
+  <section class="card rules">
+    <h3 style="margin:0 0 6px;font-family:Bitter,serif;color:var(--g)">Como pontua (10 pontos)</h3>
+    <ul style="margin:0;padding-left:20px">
+      <li>Cada família vale 1 ponto: código e família corretos (0,4) + 2 evidências corretas (0,2 cada) + foto de uma evidência (0,2).</li>
+      <li>Evidência só vale se for vista na árvore: "látex branco no corte", e não "árvore grande".</li>
+      <li>Famílias repetidas não contam. Use o mapa de árvores e o guia de campo à vontade.</li>
+    </ul>
+    <p class="note" style="margin:10px 0 0">Mapa de árvores: <a href="https://herbspectraamazonia.github.io/mapa_bosque/">abrir o mapa</a> · Guia de campo: <a href="guia-familias.pdf">baixar o PDF</a></p>
+  </section>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+{
+const FAMS=["Annonaceae","Apocynaceae","Arecaceae","Burseraceae","Chrysobalanaceae","Euphorbiaceae","Fabaceae","Lauraceae","Lecythidaceae","Malvaceae","Melastomataceae","Meliaceae","Moraceae","Myristicaceae","Myrtaceae","Rubiaceae","Sapindaceae","Sapotaceae","Urticaceae","Vochysiaceae","Outra (escreva no código)"];
+const KEY="ee7_fgd921_v1";
+let S={g:null,names:"",r:Array.from({length:10},()=>({}))};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+function toast(t){const e=$("toast");e.textContent=t;e.style.opacity=1;clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.opacity=0,1800)}
+$("groups").innerHTML=[1,2,3,4,5].map(g=>`<button class="gbtn" data-g="${g}" aria-pressed="false">G${g}</button>`).join("");
+$("groups").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;S.g=+b.dataset.g;save();render()});
+$("names").value=S.names;$("names").addEventListener("input",e=>{S.names=e.target.value;save();summary()});
+function render(){
+  document.querySelectorAll(".gbtn").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.g===S.g)));
+  $("play").hidden=!S.g; if(!S.g)return;
+  $("list").innerHTML=S.r.map((a,j)=>`<section class="card tree"><div class="tl"><div class="L">${j+1}</div><div class="hint">foto ${j+1}</div></div>
+   <div class="ev"><input type="text" data-j="${j}" data-x="c" placeholder="Código da plaqueta (ex.: GR093)" value="${esc(a.c||"")}" autocapitalize="characters">
+   <select data-j="${j}" data-x="f"><option value="">Família…</option>${FAMS.map(f=>`<option${a.f===f?" selected":""}>${f}</option>`).join("")}</select>
+   <input type="text" data-j="${j}" data-x="e1" placeholder="Evidência 1 (ex.: látex branco no corte)" value="${esc(a.e1||"")}">
+   <input type="text" data-j="${j}" data-x="e2" placeholder="Evidência 2" value="${esc(a.e2||"")}"></div></section>`).join("");
+  summary();
+}
+$("list").addEventListener("input",e=>{const t=e.target;if(!t.dataset.x)return;S.r[+t.dataset.j][t.dataset.x]=t.value;save();summary()});
+function text(){let s=`EE7 FGD921 · Grupo ${S.g}\nIntegrantes: ${S.names||"(preencher)"}\n`;S.r.forEach((a,j)=>{s+=`\n${j+1}. ${a.c||"—"} · ${a.f||"—"}\n   ${a.e1||"—"} | ${a.e2||"—"}`});return s}
+function summary(){$("out").textContent=text();const n=new Set(S.r.map(a=>a.f).filter(f=>f&&!f.startsWith("Outra"))).size+S.r.filter(a=>a.f&&a.f.startsWith("Outra")).length;$("count").textContent=Math.min(n,10)+"/10"}
+$("copy").addEventListener("click",()=>{const t=text();const done=()=>toast("Copiado! Cole no WhatsApp e mande as fotos.");
+  const fb=()=>{const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");done()}catch(e){toast("Selecione o texto abaixo e copie")}a.remove()};
+  try{navigator.clipboard.writeText(t).then(done,fb)}catch(e){fb()}});
+render();
+}
+</script>
+</body>
+</html>
