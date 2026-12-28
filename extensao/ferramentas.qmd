@@ -23,7 +23,7 @@ O FenoTree busca os registros de herbário de uma espécie na rede [speciesLink]
 :::
 
 ::: {.callout-note appearance="simple" icon="false"}
-**Versão:** 1.2.0 (22/10/2026) \| **Idiomas:** português, inglês e espanhol \| **Feito em:** R (Shiny) \| **Dados:** rede speciesLink (CRIA) \| **Licença:** MIT
+**Versão:** 1.2.1 (21/12/2026) \| **Idiomas:** português, inglês e espanhol \| **Feito em:** R (Shiny) \| **Dados:** rede speciesLink (CRIA) \| **Licença:** MIT
 :::
 
 ### O que o FenoTree faz
@@ -46,7 +46,7 @@ Dados de herbário não são um monitoramento fenológico: o esforço de coleta 
 
 ### Como citar
 
-LEDT/UFAM. *FenoTree: calendários fenológicos a partir de exsicatas*. Versão 1.2.0. Laboratório de Ecologia e Dendrologia Tropical, Universidade Federal do Amazonas, 2026. Disponível em: <https://ledtufam.shinyapps.io/fenotree/>. Dados: rede speciesLink (CRIA).
+Vasconcelos, C.C. (2026). *FenoTree: calendários fenológicos a partir de exsicatas*. Versão 1.2.1. Departamento de Ciências Florestais, Universidade Federal do Amazonas. Disponível em: <https://ledtufam.shinyapps.io/fenotree/>. Dados: rede speciesLink (CRIA).
 
 ## LeafGM {#leafgm}
 

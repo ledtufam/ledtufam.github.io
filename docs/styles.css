@@ -21,6 +21,14 @@
   margin-top:12px;
 }
 
+/* Esconde os icones ainda sem endereco (href=""); ao preencher o link, o icone aparece */
+/* (o Quarto troca href="" pelo endereco da propria pagina, por isso o "pessoas") */
+.person-links p:has(> a[href=""]),
+.person-links p:has(> a[href$="/pessoas.html"]),
+.person-links p:has(> a[href$="/pessoas"]){
+  display:none;
+}
+
 /* Remove o título "References" da bibliografia */
 
 #references {

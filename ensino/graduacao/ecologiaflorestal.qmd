@@ -79,6 +79,7 @@ categories: [Graduação, Engenharia Florestal]
 
 | Semestre | Material |
 |----------|----------|
+| **2027.1** | Em breve |
 | **2026.1** | <a href="https://drive.google.com/drive/folders/1SBfiBz0EiBc831hurP3axbzMEFfg8_0n?usp=sharing" target="_blank" class="btn btn-outline-success btn-sm"><i class="bi bi-google"></i> Drive</a> |
 
 : Acesso ao material restrito aos alunos matriculados. {.striped}

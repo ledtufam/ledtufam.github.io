@@ -146,7 +146,7 @@ Linhas de pesquisa: Biologia reprodutiva; *Parkia* (Leguminosae); Digitalizaçã
 
 <a href="https://www.researchgate.net/profile/Samyra-Chaves" title=""> ![](/assets/images/icons/rg.svg){alt="" width="22"} </a>
 
-<a href="" title="https://scholar.google.com/citations?user=wwT5kBkAAAAJ&hl=pt-BR"> <img src="/assets/images/icons/scholar.svg" width="22"/> </a>
+<a href="https://scholar.google.com/citations?user=wwT5kBkAAAAJ&hl=pt-BR" title=""> <img src="/assets/images/icons/scholar.svg" width="22"/> </a>
 
 <a href="" title=""> <img src="/assets/images/icons/github.svg" width="22"/> </a>
 :::
@@ -260,7 +260,7 @@ Universidade Federal do Amazonas (UFAM)
 Linhas de pesquisa: Espectroscopia aplicada à identificação de árvores comerciais; Herbários
 
 ::: person-links
-<a href="mailto:ana.mayo@ufam.edu.br " title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
+<a href="mailto:ana.mayo@ufam.edu.br" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
 
 <a href="https://lattes.cnpq.br/1877297301223493" title=""> ![](/assets/images/icons/lattes.svg){alt="" width="22"} </a>
 
@@ -289,7 +289,7 @@ Universidade Federal do Amazonas (UFAM)
 Linhas de pesquisa: Ecologia e Dendrologia; trilha didática; espécies florestais
 
 ::: person-links
-<a href="ayne.sa@ufam.edu.br" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
+<a href="mailto:ayne.sa@ufam.edu.br" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
 
 <a href="http://lattes.cnpq.br/0238654391031764" title=""> ![](/assets/images/icons/lattes.svg){alt="" width="22"} </a>
 
@@ -318,7 +318,7 @@ Universidade Federal do Amazonas (UFAM)
 Linhas de pesquisa: Dendrologia
 
 ::: person-links
-<a href="andre.melo@ufam.edu.br" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
+<a href="mailto:andre.melo@ufam.edu.br" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
 
 <a href="http://lattes.cnpq.br/7903256480417228" title=""> ![](/assets/images/icons/lattes.svg){alt="" width="22"} </a>
 
@@ -376,40 +376,9 @@ Universidade Federal do Amazonas (UFAM)
 Linhas de pesquisa: Dendrologia
 
 ::: person-links
-<a href="vitor.silva.1@ufam.edu.br" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
+<a href="mailto:vitor.silva.1@ufam.edu.br" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
 
 <a href="" title=""> ![](/assets/images/icons/lattes.svg){alt="" width="22"} </a>
-
-<a href="" title=""> <img src="/assets/images/icons/orcid.svg" width="22"/> </a>
-
-<a href="" title=""> ![](/assets/images/icons/rg.svg){alt="" width="22"} </a>
-
-<a href="" title=""> <img src="/assets/images/icons/scholar.svg" width="22"/> </a>
-
-<a href="xxx" title=""> <img src="/assets/images/icons/github.svg" width="22"/> </a>
-:::
-::::
-::::::
-
-#### Iniciação científica (bolsistas)
-
-:::::: columns
-::: {.column width="25%"}
-![](assets/images/people/eliandra.png){.img-fluid .rounded-circle width="180"}
-:::
-
-:::: {.column width="75%"}
-##### Eliandra Rodrigues Ferreira (ela/dela)
-
-**Graduanda \| Ciências Biológicas**\
-Universidade Federal do Amazonas (UFAM)
-
-Linhas de pesquisa: Espectroscopia aplicada à identificação de plantas; Herbários; Meliaceae; Fabaceae; Espécies CITES
-
-::: person-links
-<a href="mailto:eliandrarodrigues1819@gmail.com" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
-
-<a href="" title="http://lattes.cnpq.br/3358526069960413"> ![](/assets/images/icons/lattes.svg){alt="" width="22"} </a>
 
 <a href="" title=""> <img src="/assets/images/icons/orcid.svg" width="22"/> </a>
 
@@ -421,6 +390,8 @@ Linhas de pesquisa: Espectroscopia aplicada à identificação de plantas; Herb�
 :::
 ::::
 ::::::
+
+#### Iniciação científica (bolsistas)
 
 :::::: columns
 ::: {.column width="25%"}
@@ -468,6 +439,37 @@ Linhas de pesquisa: Espectroscopia aplicada à identificação de plantas; Herb�
 <a href="mailto:cassia.ataide@ufam.edu.br" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
 
 <a href="http://lattes.cnpq.br/6974374662437947" title=""> ![](/assets/images/icons/lattes.svg){alt="" width="22"} </a>
+
+<a href="" title=""> <img src="/assets/images/icons/orcid.svg" width="22"/> </a>
+
+<a href="" title=""> ![](/assets/images/icons/rg.svg){alt="" width="22"} </a>
+
+<a href="" title=""> <img src="/assets/images/icons/scholar.svg" width="22"/> </a>
+
+<a href="" title=""> <img src="/assets/images/icons/github.svg" width="22"/> </a>
+:::
+::::
+::::::
+
+### Egressos
+
+:::::: columns
+::: {.column width="25%"}
+![](assets/images/people/eliandra.png){.img-fluid .rounded-circle width="180"}
+:::
+
+:::: {.column width="75%"}
+#### Eliandra Rodrigues Ferreira (ela/dela)
+
+**Ex-bolsista de iniciação científica \| Ciências Biológicas**\
+Universidade Federal do Amazonas (UFAM)
+
+Linhas de pesquisa: Espectroscopia aplicada à identificação de plantas; Herbários; Meliaceae; Fabaceae; Espécies CITES
+
+::: person-links
+<a href="mailto:eliandrarodrigues1819@gmail.com" title=""> <img src="/assets/images/icons/email.svg" width="22"/> </a>
+
+<a href="http://lattes.cnpq.br/3358526069960413" title=""> ![](/assets/images/icons/lattes.svg){alt="" width="22"} </a>
 
 <a href="" title=""> <img src="/assets/images/icons/orcid.svg" width="22"/> </a>
 

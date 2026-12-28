@@ -102,8 +102,9 @@ Na versão final do EE1, cada árvore descrita pela turma vira um post no feed d
 
 ## Turmas
 
-| Semestre | Material |
-|----------|----------|
-| **2026.2** | <a href="https://drive.google.com/drive/folders/1cm5WZlNnhHUUuo_Og26-Kj6w4OrEXxIL?usp=drive_link" target="_blank" class="btn btn-outline-success btn-sm"><i class="bi bi-google"></i> Drive</a> |
+| Semestre | Monitoria | Material |
+|----------|-----------|----------|
+| **2027.1** | – | Em breve |
+| **2026.2** | André Luiz da Silva Melo (bolsista) | <a href="https://drive.google.com/drive/folders/1cm5WZlNnhHUUuo_Og26-Kj6w4OrEXxIL?usp=drive_link" target="_blank" class="btn btn-outline-success btn-sm"><i class="bi bi-google"></i> Drive</a> |
 
 : Acesso ao material restrito aos alunos matriculados. {.striped}
