@@ -9,6 +9,24 @@
     ]
   },
   {
+    "listing": "/ensino/graduacao/disciplinas.html",
+    "items": [
+      "/ensino/graduacao/fitossociologia.html",
+      "/ensino/graduacao/dendrologiatropical.html",
+      "/ensino/graduacao/ecologiaflorestal.html",
+      "/ensino/graduacao/sementesflorestais.html"
+    ]
+  },
+  {
+    "listing": "/divulgacaocientifica.html",
+    "items": [
+      "/divulgacao/posts/2026-11-27-leafgm/index.html",
+      "/divulgacao/posts/2026-11-27-pace-guias-da-floresta/index.html",
+      "/divulgacao/posts/2026-10-23-fenotree/index.html",
+      "/divulgacao/posts/2026-10-01-site-novo/index.html"
+    ]
+  },
+  {
     "listing": "/extensao/rlab/index.html",
     "items": [
       "/extensao/rlab/rotinas/primeiros-passos.html",
@@ -22,24 +40,6 @@
       "/extensao/rlab/rotinas/nomes-cientificos.html",
       "/extensao/rlab/rotinas/nomes-cientificos-excel.html",
       "/extensao/rlab/rotinas/fenologia-specieslink.html"
-    ]
-  },
-  {
-    "listing": "/divulgacaocientifica.html",
-    "items": [
-      "/divulgacao/posts/2026-11-27-leafgm/index.html",
-      "/divulgacao/posts/2026-11-27-pace-guias-da-floresta/index.html",
-      "/divulgacao/posts/2026-10-23-fenotree/index.html",
-      "/divulgacao/posts/2026-10-01-site-novo/index.html"
-    ]
-  },
-  {
-    "listing": "/ensino/graduacao/disciplinas.html",
-    "items": [
-      "/ensino/graduacao/fitossociologia.html",
-      "/ensino/graduacao/dendrologiatropical.html",
-      "/ensino/graduacao/ecologiaflorestal.html",
-      "/ensino/graduacao/sementesflorestais.html"
     ]
   }
 ]
