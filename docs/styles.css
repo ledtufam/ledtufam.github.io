@@ -121,6 +121,7 @@ h2.pub-ano { border-bottom: 2px solid #78c2ad; padding-bottom: .2rem; margin-top
 .pub-book     { background: #f3969a; }
 .pub-guide    { background: #ffce67; color: #333; }
 .pub-software { background: #8a6bbf; }
+.pub-abstract { background: #d9822b; }
 .pub-other    { background: #888; }
 .pub-links { display: inline-flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
 .pub-links .btn { font-size: .78rem; padding: .1rem .5rem; }

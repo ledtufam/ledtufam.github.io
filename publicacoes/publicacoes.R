@@ -5,7 +5,7 @@
 # Para incluir uma publicação: acrescente a referência no publicacoes.bib
 # (exportada do Zotero/Mendeley ou copiada do "Cite" da revista) e
 # renderize o site. Tipos reconhecidos: @article, @book, @software,
-# @misc, @incollection, @inproceedings, @techreport.
+# @misc, @incollection, @inproceedings (resumos em congresso), @techreport.
 # =====================================================================
 
 # Membros do LEDT destacados em negrito (sobrenome + inicial)
@@ -17,13 +17,13 @@ ledt_membros <- c("Vasconcelos, C", "Durgante, F", "Cunha, K", "Chaves, S",
 
 .textos <- list(
   pt = list(total = "publicações", preprint = "Preprint", article = "Artigo",
-            book = "Livro/Relatório", software = "Software/Dados", guide = "Guia de campo",
+            book = "Livro/Relatório", software = "Software/Dados", guide = "Guia de campo", abstract = "Resumo em congresso",
             other = "Outro", all = "Todas", link = "Acessar"),
   en = list(total = "publications", preprint = "Preprint", article = "Article",
-            book = "Book/Report", software = "Software/Data", guide = "Field guide",
+            book = "Book/Report", software = "Software/Data", guide = "Field guide", abstract = "Conference abstract",
             other = "Other", all = "All", link = "View"),
   es = list(total = "publicaciones", preprint = "Preprint", article = "Artículo",
-            book = "Libro/Informe", software = "Software/Datos", guide = "Guía de campo",
+            book = "Libro/Informe", software = "Software/Datos", guide = "Guía de campo", abstract = "Resumen en congreso",
             other = "Otro", all = "Todas", link = "Ver")
 )
 
@@ -113,10 +113,11 @@ ler_bib <- function(arquivo) {
 }
 
 .categoria <- function(e) {
-  rev <- tolower(paste(e$journal, e$publisher))
+  rev <- tolower(paste("", e$journal, e$publisher))
   if (grepl("rxiv|preprint|preprints|research square|ssrn", rev)) return("preprint")
   if (e$tipo %in% c("software", "dataset", "data")) return("software")
   if (grepl("field museum|field guide|guia", rev)) return("guide")
+  if (e$tipo %in% c("inproceedings", "conference")) return("abstract")
   if (e$tipo == "article") return("article")
   if (e$tipo %in% c("book", "techreport", "incollection", "inbook")) return("book")
   "other"
@@ -133,7 +134,7 @@ publicacoes_html <- function(arquivo = "publicacoes/publicacoes.bib", lang = "pt
   out <- c(sprintf("<p class='pub-total'>%d %s</p>", length(bib), tx$total),
            "<div class='pub-filtros'>",
            sprintf("<button class='btn btn-sm btn-success' data-cat='all'>%s</button>", tx$all))
-  for (cc in intersect(c("article", "preprint", "book", "guide", "software", "other"), cats))
+  for (cc in intersect(c("article", "preprint", "book", "guide", "software", "abstract", "other"), cats))
     out <- c(out, sprintf("<button class='btn btn-sm btn-outline-success' data-cat='%s'>%s (%d)</button>",
                           cc, tx[[cc]], sum(cats == cc)))
   out <- c(out, "</div>", "")
@@ -144,11 +145,12 @@ publicacoes_html <- function(arquivo = "publicacoes/publicacoes.bib", lang = "pt
       e <- bib[[k]]; cat_k <- cats[k]
       titulo <- .limpar_latex(e$title %||% "")
       veiculo <- .limpar_latex(e$journal %||% e$booktitle %||% e$publisher %||% "")
+      local <- if (!is.null(e$booktitle) && !is.null(e$address)) paste0(", ", .limpar_latex(e$address)) else ""
       detalhes <- c(if (!is.null(e$volume)) paste0(e$volume, if (!is.null(e$number)) paste0("(", e$number, ")")),
                     if (!is.null(e$pages)) e$pages, if (!is.null(e$version)) paste0("v", e$version))
       doi <- if (!is.null(e$doi)) .limpar_latex(e$doi) else NULL
       url <- if (!is.null(doi)) paste0("https://doi.org/", doi) else if (!is.null(e$url)) gsub("\\s", "", e$url) else NULL
-      ref <- paste0(.autores(e$author), " (", a, "). ", titulo, ". *", veiculo, "*",
+      ref <- paste0(.autores(e$author), " (", a, "). ", titulo, if (grepl("[.?!]$", titulo)) " *" else ". *", veiculo, "*", local,
                     if (length(detalhes)) paste0(", ", paste(detalhes, collapse = ", ")), ".")
       out <- c(out,
         sprintf("::: {.pub-item data-cat='%s'}", cat_k),

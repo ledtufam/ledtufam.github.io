@@ -72,6 +72,7 @@ website:
         aria-label: YouTube
 
   page-footer:
+    center: '<a href="https://info.flagcounter.com/uxzo" target="_blank" title="Visitantes pelo mundo"><img src="https://s05.flagcounter.com/map/uxzo/size_m/txt_000000/border_CCCCCC/pageviews_0/viewers_0/flags_0/" alt="Flag Counter" style="max-width:240px;height:auto;border:0"></a>'
     left: "© 2026 LEDT/UFAM. Todos os direitos reservados."
     right:
       - href: https://ccvasconcelos.github.io/
